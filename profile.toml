@@ -1,0 +1,228 @@
+# ─────────────────────────────────────────────────────────────
+#  Enhancer18 profile — the single file to edit.
+#  After changing it, run:  python3 scripts/build.py
+#  (or let the nightly workflow do it). Everything in the README
+#  panels is generated from this file + live GitHub data.
+#  Only put verified facts here: every number is shown publicly.
+# ─────────────────────────────────────────────────────────────
+
+[identity]
+name_line_1 = "Arpana Reddy"
+name_line_2 = "Madireddy"
+status      = "SEATTLE · UW GLOBAL INNOVATION EXCHANGE"
+tagline     = "I build ML systems that leave the notebook — data pipelines, LLM agents and robots that keep running when nobody is watching."
+subline     = "ML · ROBOTICS · DATA — MS TECHNOLOGY INNOVATION ’28"
+
+[links]
+linkedin    = "https://www.linkedin.com/in/marpanareddy/"
+publication = "https://doi.org/10.1109/ICAITPR63242.2024.10960010"
+email       = "madireddyarpanareddy45@gmail.com"
+github      = "https://github.com/Enhancer18"
+
+# Verified impact. kind: professional | research | publication | leadership | open-source
+[[metrics]]
+tag   = "PIPELINES · PROFESSIONAL"
+value = "1M+"
+text  = "records standardised at 99% accuracy in PySpark / Databricks for UK, NL and CA audit clients"
+accent = "teal"
+
+[[metrics]]
+tag   = "MODELS · RESEARCH"
+value = "92 / 96%"
+text  = "precision / recall predicting gemcitabine and carboplatin resistance"
+accent = "amber"
+
+[[metrics]]
+tag   = "ALIGNMENT · PROFESSIONAL"
+value = "10–15"
+text  = "annotators whose RLHF and conversation data I QC-led"
+accent = "teal"
+
+[[metrics]]
+tag   = "PUBLICATION"
+value = "IEEE"
+text  = "first-author paper, ICAITPR 2024"
+accent = "amber"
+
+[[metrics]]
+tag   = "LEADERSHIP"
+value = "3,000"
+text  = "participants at the national tech fest I led as ISTE president"
+accent = "grey"
+
+[[metrics]]
+tag   = "OPEN SOURCE"
+value = "12"
+text  = "merged pull requests to community projects (19 opened)"
+accent = "grey"
+
+# Newest first. kind: next | edu | work | research
+[[timeline]]
+date = "2028 →"
+org  = "Next"
+role = "ML / AI engineering"
+kind = "next"
+note = "Looking for a Summer 2027 internship building ML systems that leave the lab."
+
+[[timeline]]
+date = "2026 – 28"
+org  = "University of Washington · GIX"
+role = "MS Technology Innovation, Robotics"
+kind = "edu"
+note = "Hardware, HCI and robotics on top of software and ML — building physical systems with teams."
+
+[[timeline]]
+date = "2025 – 26"
+org  = "Deloitte USI"
+role = "Analytics Specialist Assistant"
+kind = "work"
+note = "Production discipline: schema validation and error detection in PySpark / Databricks pipelines for audit clients in three countries."
+
+[[timeline]]
+date = "2025"
+org  = "Deccan AI"
+role = "AI Trainer · QC lead"
+kind = "work"
+note = "How LLM behaviour is shaped: RLHF, multimodal prompting, and leading quality control for a 10–15 person team."
+
+[[timeline]]
+date = "2024 – 25"
+org  = "CV & Deep Learning Center"
+role = "Research Assistant"
+kind = "research"
+note = "Research rigour: deep models for chemotherapy-resistance prediction, published at IEEE ICAITPR 2024."
+
+[[timeline]]
+date = "2024"
+org  = "Lead Semantics"
+role = "Software Engineer Intern (NLP)"
+kind = "work"
+note = "Shipping into a real product: POS tagging, parsing and semantic similarity features with spaCy and Transformers."
+
+[[timeline]]
+date = "2021 – 25"
+org  = "GNITS Hyderabad"
+role = "B.Tech CSE (AI & ML)"
+kind = "edu"
+note = "The foundation — plus ISTE chapter president, GSSoC mentor, and a keynote to a 3,000-person tech fest."
+
+[publication]
+title   = "Mapping the Genomic Response to Chemotherapy Agents"
+authors = "M. Arpana Reddy (first author), R. Anusha, G. Anushka, M. Farheenunnisa, N. Shravani"
+venue   = "IEEE ICAITPR 2024 · Hyderabad"
+doi     = "10.1109/ICAITPR63242.2024.10960010"
+interests = "ML for health and biological data · perception · autonomous decision-making"
+
+[[certifications]]
+issuer = "AWS"
+name   = "Certified AI Practitioner"
+date   = "Jul 2026 · valid to 2029"
+url    = "https://www.credly.com/badges/2292efae-ba95-4e97-b3c9-165be101ee2e"
+featured = true
+
+[[certifications]]
+issuer = "MICROSOFT"
+name   = "Fabric Data Engineer Associate"
+date   = "Aug 2026 · valid to 2027"
+url    = "https://learn.microsoft.com/api/credentials/share/en-in/MarpanaReddy-3168/FFE0D4AA7DEB907B?sharingId=8208BF86939DC457"
+featured = true
+
+[[certifications]]
+issuer = "MICROSOFT"
+name   = "Azure AI Fundamentals"
+date   = "Jul 2026"
+url    = "https://learn.microsoft.com/api/credentials/share/en-us/MarpanaReddy-3168/A0301EF85227BCCD?sharingId=8208BF86939DC457"
+featured = true
+
+[[certifications]]
+issuer = "IBM"
+name   = "Artificial Intelligence Fundamentals"
+date   = "Sep 2024"
+url    = "https://www.credly.com/badges/472075da-1d7c-4f27-a916-76a690d77f72/public_url"
+featured = false
+
+[[certifications]]
+issuer = "GOOGLE"
+name   = "AI Essentials"
+date   = "Dec 2024"
+url    = "https://www.credly.com/badges/1b8ebb43-fcaa-4a83-841c-bde285e96e7d/public_url"
+featured = false
+
+[[awards]]
+title = "2nd place, Project Expo"
+detail = "Computer Society of India · of 40 teams · drug-resistance forecasting"
+date = "MAR 2025"
+
+[[awards]]
+title = "Young Engineer’s Award"
+detail = "Indian Society for Technical Education · selected from 75"
+date = "SEP 2024"
+
+[[awards]]
+title = "NLP Telegram Bot Contest — finalist"
+detail = "AIMER Society · 1 of 12 · medical-query chatbot"
+date = "JUL 2024"
+
+[[awards]]
+title = "GirlScript Summer of Code"
+detail = "Contributor ’23 → Project Mentor ’24–25"
+date = "2023 – 25"
+
+[[awards]]
+title = "Exceptional EB Member"
+detail = "Street Cause Hyderabad · coordinated a 200-volunteer run"
+date = "JUN 2023"
+
+# Three tiers, kept honest: professional use / project use / learning now.
+[[skills]]
+domain = "AI & machine learning"
+professional = ["NLP pipelines", "spaCy", "Transformers"]
+projects = ["deep learning", "scikit-learn", "MediaPipe"]
+learning = ["reinforcement learning"]
+
+[[skills]]
+domain = "Generative AI & agents"
+professional = ["RLHF data", "prompt engineering", "multimodal prompting"]
+projects = ["OpenAI API", "LLM assistants"]
+learning = ["agent evaluation", "LLM observability"]
+
+[[skills]]
+domain = "Data engineering"
+professional = ["PySpark", "Databricks", "ETL validation"]
+projects = ["Pandas", "Tableau", "Power BI"]
+learning = ["Microsoft Fabric"]
+
+[[skills]]
+domain = "Robotics & embedded"
+professional = []
+projects = ["ESP32-S3", "Arduino C++", "serial protocols"]
+learning = ["ROS 2"]
+
+[[skills]]
+domain = "Languages"
+professional = ["Python", "SQL"]
+projects = ["C / C++", "Java", "JavaScript"]
+learning = []
+
+[[skills]]
+domain = "Tools & infra"
+professional = ["Git"]
+projects = ["Docker", "Linux"]
+learning = ["AWS"]
+
+[now]
+learning = ["ROS 2", "reinforcement learning", "agentic AI systems", "LLM evaluation & observability", "embedded intelligence", "production ML"]
+looking_for = "Summer 2027 internships where models meet the real world."
+roles = ["ML Engineer", "AI / LLM Engineer", "Computer Vision", "Robotics Software", "Data Engineer", "SDE"]
+
+[quote]
+text = "Engineer for the human in the loop, not the demo on the stage."
+attribution = "— how I try to build"
+
+[activity]
+login = "Enhancer18"
+# Mood rules for Unit-18 (see scripts/activity.py)
+rest_after_quiet_days = 3
+celebrate_streaks = [7, 14, 30, 50, 100, 200, 365]
+# Byte counts for these are inflated by saved outputs / markup, so they are left out of the language bar.
+ignore_languages = ["Jupyter Notebook", "HTML", "CSS", "Makefile", "Shell", "Dockerfile"]
