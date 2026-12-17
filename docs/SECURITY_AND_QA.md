@@ -10,7 +10,7 @@
 | Untrusted input | All config and API values pass through `esc()` (XML-escaped, control characters stripped). API data is validated (`validate()`): dates parsed, counts coerced to non-negative ints, names length-capped. |
 | Generated SVGs | `check.py` rejects any SVG containing `<script>`, `foreignObject`, `javascript:` or external `href`/`url()`; requires `<title>` and `<desc>`. |
 | Loops | Commits made with the built-in token do not trigger further workflow runs; the commit message also carries `[skip ci]`. |
-| Personal data | No phone number, address, references or IDs appear anywhere. Email and LinkedIn are published with the owner's approval. The resume PDF is withheld until an updated, contact-trimmed version is supplied. |
+| Personal data | No phone number, address, references or IDs appear anywhere. Email and LinkedIn are published with the owner's approval. No resume is published. |
 | Employer confidentiality | No client names, internal systems or the Deccan AI acquisition are mentioned; metrics are limited to what the owner's resume states. |
 | Contribution data | Read-only. Nothing generates, backdates or alters commits. |
 
